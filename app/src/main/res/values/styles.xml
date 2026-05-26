@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Card Style -->
+    <style name="Widget.Safeguard.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+
+    <!-- Base Text Appearance -->
+    <style name="TextAppearance.Safeguard" parent="android:TextAppearance" />
+
+    <!-- Title Text -->
+    <style name="TextAppearance.Safeguard.Title">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/primary_red</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:letterSpacing">0.15</item>
+    </style>
+
+    <!-- Subtitle Text -->
+    <style name="TextAppearance.Safeguard.Subtitle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Body Text -->
+    <style name="TextAppearance.Safeguard.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Card Title -->
+    <style name="TextAppearance.Safeguard.CardTitle">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <!-- Card Value -->
+    <style name="TextAppearance.Safeguard.CardValue">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Toolbar -->
+    <style name="Widget.Safeguard.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/surface_white</item>
+        <item name="titleTextColor">@color/text_dark</item>
+        <item name="navigationIconTint">@color/text_dark</item>
+    </style>
+</resources>

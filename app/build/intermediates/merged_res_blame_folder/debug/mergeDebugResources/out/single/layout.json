@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\activity_fake_call.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\activity_fake_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\dialog_add_contact.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\dialog_add_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\activity_sos_countdown.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\activity_sos_countdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\activity_history.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\activity_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\activity_contacts.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\activity_contacts.xml"
+    },
+    {
+        "merged": "com.safeguard.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.safeguard.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\item_empty_slot.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\item_empty_slot.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\activity_permissions.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\activity_permissions.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\item_contact_initial.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\item_contact_initial.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\activity_sos_sent.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\activity_sos_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\item_contact.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\item_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\bottomsheet_add_contact.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\bottomsheet_add_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\item_history.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-mergeDebugResources-3:\\layout\\item_permission_card.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.5\\com.safeguard.app-main-6:\\layout\\item_permission_card.xml"
+    }
+]

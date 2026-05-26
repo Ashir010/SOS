@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_bg_sos_button.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/bg_sos_button.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_close.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_add.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/layout_activity_settings.xml.flat",
+        "source": "com.safeguard.app-main-6:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_call_end.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_call_end.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_delete.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_gps.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_gps.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_phone.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_check_circle.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_bg_status_chip.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/bg_status_chip.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_sos_notification.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_sos_notification.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/layout_dialog_add_contact.xml.flat",
+        "source": "com.safeguard.app-main-6:/layout/dialog_add_contact.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_location.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_bg_status_chip_inactive.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/bg_status_chip_inactive.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.safeguard.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/layout_item_contact.xml.flat",
+        "source": "com.safeguard.app-main-6:/layout/item_contact.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_map.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_bg_fake_call_decline.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/bg_fake_call_decline.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_bg_fake_call_accept.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/bg_fake_call_accept.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_shield.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_shield.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_history.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/layout_item_history.xml.flat",
+        "source": "com.safeguard.app-main-6:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.safeguard.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_search.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_contacts.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_contacts.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_settings.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/layout_activity_contacts.xml.flat",
+        "source": "com.safeguard.app-main-6:/layout/activity_contacts.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_back.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_bg_sos_pulse.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/bg_sos_pulse.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_person.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_ic_home.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/drawable_bg_card.xml.flat",
+        "source": "com.safeguard.app-main-6:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.safeguard.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.safeguard.app-main-6:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/layout_activity_fake_call.xml.flat",
+        "source": "com.safeguard.app-main-6:/layout/activity_fake_call.xml"
+    },
+    {
+        "merged": "com.safeguard.app-merged_res-4:/layout_activity_history.xml.flat",
+        "source": "com.safeguard.app-main-6:/layout/activity_history.xml"
+    }
+]

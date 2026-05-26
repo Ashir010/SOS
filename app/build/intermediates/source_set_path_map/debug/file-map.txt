@@ -1,0 +1,39 @@
+com.safeguard.app-pngs-0 C:\SOS Emergency app\app\build\generated\res\pngs\debug
+com.safeguard.app-resValues-1 C:\SOS Emergency app\app\build\generated\res\resValues\debug
+com.safeguard.app-packageDebugResources-2 C:\SOS Emergency app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.safeguard.app-packageDebugResources-3 C:\SOS Emergency app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.safeguard.app-merged_res-4 C:\SOS Emergency app\app\build\intermediates\merged_res\debug
+com.safeguard.app-debug-5 C:\SOS Emergency app\app\src\debug\res
+com.safeguard.app-main-6 C:\SOS Emergency app\app\src\main\res
+com.safeguard.app-appcompat-resources-1.6.1-7 C:\Users\HP\.gradle\caches\transforms-3\098a690a48516a808551af953db7d114\transformed\appcompat-resources-1.6.1\res
+com.safeguard.app-transition-1.2.0-8 C:\Users\HP\.gradle\caches\transforms-3\0f09bd289dd54935078c395830f060a8\transformed\transition-1.2.0\res
+com.safeguard.app-lifecycle-livedata-core-2.8.4-9 C:\Users\HP\.gradle\caches\transforms-3\1faa2781aea426cadfd67600ccfa058c\transformed\lifecycle-livedata-core-2.8.4\res
+com.safeguard.app-viewpager2-1.0.0-10 C:\Users\HP\.gradle\caches\transforms-3\2a49fcf6954a91de46009159d55dc9c1\transformed\viewpager2-1.0.0\res
+com.safeguard.app-lifecycle-livedata-core-ktx-2.8.4-11 C:\Users\HP\.gradle\caches\transforms-3\2d9beb72bc79b9955a344eaef3b20c1e\transformed\lifecycle-livedata-core-ktx-2.8.4\res
+com.safeguard.app-coordinatorlayout-1.1.0-12 C:\Users\HP\.gradle\caches\transforms-3\3113393bf318ad1e9d3ef302d68b319a\transformed\coordinatorlayout-1.1.0\res
+com.safeguard.app-constraintlayout-2.1.4-13 C:\Users\HP\.gradle\caches\transforms-3\380f7075e232ef71f879af882f30e6bc\transformed\constraintlayout-2.1.4\res
+com.safeguard.app-lifecycle-viewmodel-release-14 C:\Users\HP\.gradle\caches\transforms-3\3af6d2d33de01df1ac0a8b763b647b80\transformed\lifecycle-viewmodel-release\res
+com.safeguard.app-cardview-1.0.0-15 C:\Users\HP\.gradle\caches\transforms-3\436972c7bda7355880193290c809f83f\transformed\cardview-1.0.0\res
+com.safeguard.app-lifecycle-livedata-2.8.4-16 C:\Users\HP\.gradle\caches\transforms-3\46a04c2c4b0804e11a0e976ed8f4260a\transformed\lifecycle-livedata-2.8.4\res
+com.safeguard.app-play-services-basement-18.1.0-17 C:\Users\HP\.gradle\caches\transforms-3\4fab66569e0138a54d5d84915a0e99a8\transformed\play-services-basement-18.1.0\res
+com.safeguard.app-appcompat-1.6.1-18 C:\Users\HP\.gradle\caches\transforms-3\52e4f89fad30009b9efd20d7420be9a0\transformed\appcompat-1.6.1\res
+com.safeguard.app-core-1.12.0-19 C:\Users\HP\.gradle\caches\transforms-3\56373ed35739f08bddbb18b7ed7e4113\transformed\core-1.12.0\res
+com.safeguard.app-annotation-experimental-1.4.0-20 C:\Users\HP\.gradle\caches\transforms-3\7df92b495dc6e03c4abf6e2713fcd10b\transformed\annotation-experimental-1.4.0\res
+com.safeguard.app-play-services-base-18.1.0-21 C:\Users\HP\.gradle\caches\transforms-3\8b6682902c3e58ac840d50268e01e882\transformed\play-services-base-18.1.0\res
+com.safeguard.app-recyclerview-1.1.0-22 C:\Users\HP\.gradle\caches\transforms-3\91c5592d8b813c532954fbbef681ff46\transformed\recyclerview-1.1.0\res
+com.safeguard.app-browser-1.8.0-23 C:\Users\HP\.gradle\caches\transforms-3\9db78c2108158544c0b465bd4f1a742e\transformed\browser-1.8.0\res
+com.safeguard.app-lifecycle-viewmodel-savedstate-2.8.4-24 C:\Users\HP\.gradle\caches\transforms-3\9ebdc2cc9e5417568a0c45621a1e08e0\transformed\lifecycle-viewmodel-savedstate-2.8.4\res
+com.safeguard.app-startup-runtime-1.1.1-25 C:\Users\HP\.gradle\caches\transforms-3\9fab4078351899b0c458a557358a45e7\transformed\startup-runtime-1.1.1\res
+com.safeguard.app-activity-1.8.0-26 C:\Users\HP\.gradle\caches\transforms-3\a81c0db9def1313ad4b684c67f6db290\transformed\activity-1.8.0\res
+com.safeguard.app-emoji2-1.2.0-27 C:\Users\HP\.gradle\caches\transforms-3\ad646c525be40aabed7e1a64f77bb22a\transformed\emoji2-1.2.0\res
+com.safeguard.app-core-ktx-1.12.0-28 C:\Users\HP\.gradle\caches\transforms-3\b35efb05be2b430d2a05fbaa16496514\transformed\core-ktx-1.12.0\res
+com.safeguard.app-profileinstaller-1.3.1-29 C:\Users\HP\.gradle\caches\transforms-3\bebad4ad1468634d2c3244e5e0b448d2\transformed\profileinstaller-1.3.1\res
+com.safeguard.app-emoji2-views-helper-1.2.0-30 C:\Users\HP\.gradle\caches\transforms-3\c2e24de8203887e0fc6b4749461497f8\transformed\emoji2-views-helper-1.2.0\res
+com.safeguard.app-fragment-1.3.6-31 C:\Users\HP\.gradle\caches\transforms-3\c9d767b6a3dd76e09f67c4c01fd5a7fa\transformed\fragment-1.3.6\res
+com.safeguard.app-savedstate-1.2.1-32 C:\Users\HP\.gradle\caches\transforms-3\d58cf5b6901bea66bdcc7c80289af838\transformed\savedstate-1.2.1\res
+com.safeguard.app-lifecycle-runtime-release-33 C:\Users\HP\.gradle\caches\transforms-3\dba968adb000650b40d487146a675141\transformed\lifecycle-runtime-release\res
+com.safeguard.app-material-1.11.0-34 C:\Users\HP\.gradle\caches\transforms-3\dd256f855948095e9e77dd49115f75e9\transformed\material-1.11.0\res
+com.safeguard.app-swiperefreshlayout-1.1.0-35 C:\Users\HP\.gradle\caches\transforms-3\e37095e9aa44e5e46243814d9e7b9dcf\transformed\swiperefreshlayout-1.1.0\res
+com.safeguard.app-core-runtime-2.2.0-36 C:\Users\HP\.gradle\caches\transforms-3\e6c41e497db6ebe60deb98a71b30e461\transformed\core-runtime-2.2.0\res
+com.safeguard.app-drawerlayout-1.1.1-37 C:\Users\HP\.gradle\caches\transforms-3\ecf3e6bc2a3da8a37d2b557ff0564599\transformed\drawerlayout-1.1.1\res
+com.safeguard.app-lifecycle-process-2.8.4-38 C:\Users\HP\.gradle\caches\transforms-3\ee1e96f804c2940b001bc986867e3a7a\transformed\lifecycle-process-2.8.4\res

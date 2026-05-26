@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_light">#F5F5F5</color>
+    <color name="black_button">#111111</color>
+    <color name="call_accept_green">#4CAF50</color>
+    <color name="call_decline_red">#F44336</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="contact_card_bg">#FAFAFA</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="emergency_card_bg">#26000000</color>
+    <color name="emergency_red">#C8102E</color>
+    <color name="emergency_red_dark">#8B0000</color>
+    <color name="emergency_red_glow">#FF4D6D</color>
+    <color name="error_red">#D32F2F</color>
+    <color name="fake_call_bg">#1B1B1B</color>
+    <color name="haptic_pill_bg">#33FFFFFF</color>
+    <color name="nav_background">#FFFFFF</color>
+    <color name="nav_selected">#D32F2F</color>
+    <color name="nav_unselected">#9E9E9E</color>
+    <color name="onboarding_bg">#F7F7F7</color>
+    <color name="onboarding_border">#F3CACA</color>
+    <color name="primary_red">#D32F2F</color>
+    <color name="primary_red_dark">#B71C1C</color>
+    <color name="primary_red_light">#FFCDD2</color>
+    <color name="primary_red_ripple">#40D32F2F</color>
+    <color name="shimmer">#F0F0F0</color>
+    <color name="sos_button_center">#D32F2F</color>
+    <color name="sos_pulse_ring">#30D32F2F</color>
+    <color name="sos_pulse_ring_outer">#10D32F2F</color>
+    <color name="status_bar">#C62828</color>
+    <color name="success_green">#2E7D32</color>
+    <color name="success_green_light">#E8F5E9</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_secondary">#616161</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="verified_bg">#FDECEC</color>
+    <color name="warning_orange">#F57C00</color>
+    <string name="about">About</string>
+    <string name="accept_call">Accept</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="app_name">Safeguard</string>
+    <string name="app_title">SAFEGUARD</string>
+    <string name="auto_countdown">Auto Countdown</string>
+    <string name="auto_countdown_desc">3-second countdown before sending SOS</string>
+    <string name="cancel">Cancel</string>
+    <string name="contact_added">Contact added successfully</string>
+    <string name="contact_deleted">Contact removed</string>
+    <string name="contact_name_hint">Contact Name</string>
+    <string name="contacts_monitored">%d Emergency contacts monitored</string>
+    <string name="decline_call">Decline</string>
+    <string name="delete">Delete</string>
+    <string name="delete_contact_message">Remove %s from emergency contacts?</string>
+    <string name="delete_contact_title">Delete Contact</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">Network error. SMS will still be sent.</string>
+    <string name="error_no_contacts">Please add at least one emergency contact first</string>
+    <string name="error_no_location">Unable to get your location</string>
+    <string name="fake_call">Fake Call</string>
+    <string name="fake_call_desc">Simulate an incoming phone call</string>
+    <string name="fake_caller_name">Mom</string>
+    <string name="fetching_location">Fetching location…</string>
+    <string name="gps_active">Active</string>
+    <string name="gps_inactive">Inactive</string>
+    <string name="gps_status_label">GPS Status</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="hold_to_activate">Hold for 2 seconds to activate</string>
+    <string name="incoming_call">Incoming Call</string>
+    <string name="last_sos">Last SOS: %s</string>
+    <string name="last_sos_never">Last SOS: Never</string>
+    <string name="location_label">Location</string>
+    <string name="location_unavailable">Location unavailable</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_history">History</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_settings">Settings</string>
+    <string name="no_contacts_desc">Add contacts who will receive your SOS alerts</string>
+    <string name="no_contacts_monitored">No emergency contacts added</string>
+    <string name="no_contacts_yet">No Emergency Contacts</string>
+    <string name="no_history">No SOS History</string>
+    <string name="no_history_desc">Your SOS events will appear here</string>
+    <string name="permission_location">Location permission is needed to share your location during SOS</string>
+    <string name="permission_required">Permissions Required</string>
+    <string name="permission_sms">SMS permission is needed to send emergency alerts</string>
+    <string name="phone_number_hint">Phone Number</string>
+    <string name="profile">Profile</string>
+    <string name="save">Save</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="settings">Settings</string>
+    <string name="shake_detection">Shake Detection</string>
+    <string name="shake_detection_desc">Trigger SOS by shaking phone vigorously</string>
+    <string name="sos_channel_desc">Emergency SOS alert notifications</string>
+    <string name="sos_channel_name">SOS Alerts</string>
+    <string name="sos_history">SOS History</string>
+    <string name="sos_message">🚨 EMERGENCY! I need help. My location: %s</string>
+    <string name="sos_notification_text">Sending emergency alerts…</string>
+    <string name="sos_notification_title">🚨 SOS Active</string>
+    <string name="sos_sent_failed">Failed to send some alerts</string>
+    <string name="sos_sent_success">SOS Sent Successfully!</string>
+    <string name="sos_text">SOS</string>
+    <string name="status_protected">You are protected</string>
+    <string name="status_unprotected">Protection inactive</string>
+    <string name="test_sos">Test SOS</string>
+    <string name="test_sos_desc">Send a test alert to yourself only</string>
+    <string name="version_info">Safeguard v1.0</string>
+    <string name="view_on_map">View on Map</string>
+    <string name="your_name">Your Name</string>
+    <string name="your_phone">Your Phone</string>
+    <style name="TextAppearance.Safeguard" parent="android:TextAppearance"/>
+    <style name="TextAppearance.Safeguard.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="TextAppearance.Safeguard.CardTitle">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+    <style name="TextAppearance.Safeguard.CardValue">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.Safeguard.Subtitle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.Safeguard.Title">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/primary_red</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:letterSpacing">0.15</item>
+    </style>
+    <style name="Theme.Safeguard" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorPrimary">@color/primary_red</item>
+        <item name="colorPrimaryDark">@color/primary_red_dark</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+        <item name="colorSecondary">@color/primary_red</item>
+        <item name="colorOnSecondary">@color/text_white</item>
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_white</item>
+        <item name="colorOnSurface">@color/text_dark</item>
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:navigationBarColor">@color/nav_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.Safeguard.FakeCall" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@color/fake_call_bg</item>
+        <item name="android:navigationBarColor">@color/fake_call_bg</item>
+        <item name="android:colorBackground">@color/fake_call_bg</item>
+    </style>
+    <style name="Widget.Safeguard.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+    <style name="Widget.Safeguard.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/surface_white</item>
+        <item name="titleTextColor">@color/text_dark</item>
+        <item name="navigationIconTint">@color/text_dark</item>
+    </style>
+</resources>
